@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2823d210d3fe6b74abef9e00fe16e5cb, type: 3}
+  m_Name: HealData
+  m_EditorClassIdentifier: Assembly-CSharp::SpellData
+  spellName: Heal
+  icon: {fileID: 2893129219600392011, guid: b14393622699511448da5cad7907fcc4, type: 3}
+  iconSize: {x: 85, y: 85}
+  energyCost: 3
+  effectType: 1
+  radius: 2.5
+  power: 120
+  affectBuildings: 0
+  effectPrefab: {fileID: 2352528223532399815, guid: c83212fef2d18254f9c3379b0aa12762, type: 3}
+  effectDuration: 1
